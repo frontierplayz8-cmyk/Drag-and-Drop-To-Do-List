@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  color: #fff;
+}
+
+body {
+  background-color: rgb(65, 12, 12);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+}
+
+logo h2 {
+  font-size: 28px;
+}
+
+menu button {
+  height: 40px;
+  width: 120px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.23, 1, 0.320, 1);
+  background-color: rgba(6, 6, 41, 0.564);
+}
+
+menu button:hover {
+  background-color: #ffffff4b;
+  outline: 1px solid #ffffff72;
+  font-size: 18px;
+  width: 140px;
+}
+
+hero {
+  display: flex;
+  justify-content: space-evenly;
+  position: absolute;
+  height: 90%;
+  width: 95%;
+  margin-left: 2.5%;  
+  gap: 20px;
+}
+
+.column1 {
+  background-color: #542f2f2e;
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+}
+
+.column2 {
+  background-color: #542f2f2e;
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+}
+
+.column3 {
+  background-color: #542f2f2e;
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+}
+
+header {
+  height: 70px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+  border-bottom: 1px solid rgba(28, 76, 124, 0.333);
+  justify-content: space-between;
+}
+
+header h2 {
+  margin-left: 30px;
+}
+
+header p {
+  font-size: 25px;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  margin-right: 30px;
+  align-items: center;
+  justify-content: center;
+}
+
+.task-wrapper {
+  overflow-x: hidden;
+  display: flex;
+  flex-grow: 1;
+  padding: 0 16px;
+  flex-direction: column;
+}
+
+.task {
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  height: 100px;
+  justify-content: center;
+  padding: 0 20px;
+  margin-top: 10px;
+  background-color: #6629299d;
+  cursor: grab;
+}
+
+.title h1 {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.disc p {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.task button {
+  align-self: flex-end;
+  height: 30px;
+  width: 90px;
+  border: none;
+  background-color: #7e36369d;
+}
+
+.hover {
+  border: 3px dashed;
+  border-radius: 20px;
+  transition: ease-in-out 0.4s;
+  transform: scale(1.05);
+}
+
+.taskadd {
+  position: absolute;
+  z-index: 10000;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  background-color: #222;
+  height: max-content;
+  padding: 30px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  width: 400px;
+  border-radius: 20px;
+}
+
+.taskheader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.taskmid {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 10px;
+}
+
+#imput1 {
+  background-color: #6c0a0a6c;
+  height: 50px;
+  border: none;
+  font-size: 20px;
+  padding-left: 8px;
+  border-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#textarea {
+  background-color: #6c0a0a6c;
+  resize: none;
+  height: 100px;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  padding: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.tasklower {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tasklower button {
+  width: 50%;
+  height: 40px;
+  font-size: 25px;
+  background-color: #7e36369d;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
